@@ -32,6 +32,8 @@ Create your repository from this template, then rename four places:
 | `aliases` | `["dm"]` | your shortcuts |
 | entry-point key and value | `demo = "erispulse_cli_template.command:DemoCommand"` | your class path |
 
+Alternatively, `epsdk create cli -n MyCommand` generates the same skeleton directly — no need to clone this template.
+
 ## Structure
 
 ```

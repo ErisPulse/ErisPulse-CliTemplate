@@ -32,6 +32,8 @@
 | `aliases` | `["dm"]` | 自分の短縮形 |
 | entry-point のキーと値 | `demo = "erispulse_cli_template.command:DemoCommand"` | 自分のクラスパス |
 
+`epsdk create cli -n MyCommand` で同等のスケルトンを直接生成することもできます（このテンプレートのクローンは不要）。
+
 ## 構成
 
 ```

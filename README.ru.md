@@ -32,6 +32,8 @@
 | `aliases` | `["dm"]` | ваши сокращения |
 | Ключ и значение entry-point | `demo = "erispulse_cli_template.command:DemoCommand"` | путь к вашему классу |
 
+Аналогичный каркас можно создать напрямую командой `epsdk create cli -n MyCommand` — клонировать шаблон не нужно.
+
 ## Структура
 
 ```

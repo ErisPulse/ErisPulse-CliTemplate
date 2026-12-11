@@ -32,6 +32,8 @@
 | `aliases` | `["dm"]` | 你的简写 |
 | entry-point 键与值 | `demo = "erispulse_cli_template.command:DemoCommand"` | 你的类路径 |
 
+也可直接用 `epsdk create cli -n MyCommand` 生成同类骨架，无需克隆本模板。
+
 ## 结构
 
 ```
