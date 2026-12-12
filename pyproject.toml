@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ErisPulse-CliTemplate"
+version = "0.1.0"
+description = "ErisPulse CLI 扩展模板 | ErisPulse CLI extension template"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "ErisDev" }]
+
+# 软依赖：不硬绑定框架；运行时探测版本（见 command.py）
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8", "tomli>=2; python_version < '3.11'"]
+
+[project.entry-points."erispulse.cli.commands"]
+# 安装后 epsdk 经入口点发现并注册该命令：epsdk demo
+demo = "erispulse_cli_template.command:DemoCommand"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/erispulse_cli_template"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "C4", "UP", "SIM", "RET", "PIE", "RUF", "PTH", "PERF", "FURB", "PL", "N"]
+# RUF001/002/003 把全角中文标点视为歧义字符，对中文项目纯误报
+# PLC0415 软依赖探测须函数内 import
+ignore = ["RUF001", "RUF002", "RUF003", "PLC0415", "PLR2004"]
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]
